@@ -1,4 +1,4 @@
-# QASP Solver
+# QASP solver
 
 Quantum algorithms for solving ASP programs.
 
